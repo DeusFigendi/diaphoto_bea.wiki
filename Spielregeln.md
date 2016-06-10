@@ -1,9 +1,11 @@
-“Spielregeln” für  #Diaphoto_bea:
+# “Spielregeln” für  #Diaphoto_bea:
 
-**Wer kann mitmachen?**
+### Wer kann mitmachen?
+
 > Jede/r der/die Spaß am spielen, am fotografieren und an der gemeinsamen Aktion hat
 
-**Was sollte beachtet werden?**
+### Was sollte beachtet werden?
+
 Die Bilder sollten
 - in der entsprechenden Woche bearbeitet worden sein 
 - unter einer Lizenz stehen, die das bearbeiten erlaubt (siehe dazu -> [Die aktuellen Lizenzen](https://de.wikipedia.org/wiki/Creative_Commons#Die_aktuellen_Lizenzen))
@@ -13,14 +15,14 @@ Die Bilder sollten
 
 Es geht auch hier nicht um Perfektion oder Konkurrenz. Alle bearbeiteten Fotos sind einzigartig und haben alle ihre Berechtigung hier zu sein. Wichtig ist der Spaß an der gemeinsamen Sache
 
-**Wie sollen die Fotos getaggt werden?**
+### Wie sollen die Fotos getaggt werden?
 
 **Die Fotos möglichst immer mit**
 - #diaphoto_bea und z.B. #diaphoto_bea1618 taggen (dabei steht die erste Zahl fürs Jahr und die zweite für die Woche) – somit finden andere Teilnehmende am beten alle bearbeiteten Bilder einer Woche
 - weitere mögliche Tags :  #foto #photo #fotografie #photography #Fotomanipulation #Bildbearbeitung #mywork und das Aufnahmedatum
 - wäre auch schön, wenn ihr dazu taggt,  mit welchem Programm ihr das Bild bearbeitet habt (z.B. #gimp, #krita, #inkscape.. etc ) 
 
-**Wie wird das zu bearbeitende Bild ermittelt?**
+### Wie wird das zu bearbeitende Bild ermittelt?
 Das Thema wechselt wöchentlich. Dazu wählt die Person die das letzte Thema gewählt hat, eine Person aus den Leuten die bei der Aktion mitmachen aus und reicht „das Stöcken“ weiter.
 
 → Am Ende der Woche  suchst du unter den bisherigen TeilnehmerInnen eine Person, die ein Bild zum Bearbeiten aussucht. Das kann ein Selbstgeknipstes sein, oder ein Foto aus dem Netz, das unter einer freien Lizenz steht (und bearbeitet werden darf) es hat sich herauskristalisiert, dass stehts ein Bild aus #diaphoto -Aktion der Vorwoche gewählt wird.
@@ -35,5 +37,5 @@ Zu gewinnen gibt es:
 - Spaß 
 - neue Kontakte 
 
-#Diaphoto, #Diaphoto_bea, #Diaphoto_bea-reloaded, #Foto, #photo, #Fotomanipuation, #Bildbearbeitung, #Fotografie, #neuhier, #Spaß, #kreativ, #Spiel, #diaphoto1601
+\#Diaphoto, #Diaphoto_bea, #Diaphoto_bea-reloaded, #Foto, #photo, #Fotomanipuation, #Bildbearbeitung, #Fotografie, #neuhier, #Spaß, #kreativ, #Spiel, #diaphoto1601
 
