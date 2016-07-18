@@ -14,4 +14,8 @@ Dies ist eine Auflistung aller Leute, die "das Stöckchen" schonmal hatten. Sie 
 | #diaphoto_bea1626 | katinka            | yesbutno@pod.geraspora.de        |   |
 | #diaphoto_bea1627 | Skeletor           | skeletor@pod.geraspora.de        |   |
 | #diaphoto_bea1628 | (((Deus Figendi))) | deusfigendi@pod.geraspora.de     |   |
-| #diaphoto_bea1629 |                    |                                  |   |
+| #diaphoto_bea1629 | Lillyliberty       | lilly_liberty@pod.geraspora.de   |   |
+| #diaphoto_bea1630 |                    |                                  |   |
+| #diaphoto_bea1631 |                    |                                  |   |
+| #diaphoto_bea1632 |                    |                                  |   |
+| #diaphoto_bea1633 |                    |                                  |   |
