@@ -1,5 +1,7 @@
 Dieses Doukument soll eine kleine Hilfestellung geben wie ihr eure Bilder lizensieren dürft aufgrund dessen wie die Vorlage lizensiert war. Die Absätze sollen so formuliert sein, dass man sie direkt in den Startbeitrag kopieren kann um den Teilnehmern diesbezüglich zu helfen.
 
+![Hilfegrafik](https://upload.wikimedia.org/wikipedia/commons/9/9a/Vectorized_CC_License_Compatibility_Chart_compact.svg)
+
 ## Die Vorlage ist lizensiert als CC-BY CC-BY-NC oder CC0
 
 Ihr könnt eure Bilder unter jeder beliebigen Lizenz posten, auch unter gar keinen  (also: Alle Rechte vorbehalten). Auch könnt ihr beliebige andere freie Bilder verwenden um eurer Bild zu bereichern.
