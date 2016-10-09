@@ -17,5 +17,15 @@ Dies ist eine Auflistung aller Leute, die "das Stöckchen" schonmal hatten. Sie 
 | #diaphoto_bea1629 | Lillyliberty       | lilly_liberty@pod.geraspora.de   |   |
 | #diaphoto_bea1630 | BeatclubFC         | mikhailmuzakmen@pod.geraspora.de |   |
 | #diaphoto_bea1631 | (: aNNa :) blume   | lizzischmidt@pod.geraspora.de    |   |
-| #diaphoto_bea1632 |                    |                                  |   |
-| #diaphoto_bea1633 |                    |                                  |   |
+| #diaphoto_bea1632 | Harry Göhde        | nebukadnezar@sechat.org          |   |
+| #diaphoto_bea1633 | Horschtel          | horschtel@pod.geraspora.de       |   |
+| #diaphoto_bea1634 | katinka            | yesbutno@pod.geraspora.de        |   |
+| #diaphoto_bea1635 | ohalois            | johalois@diasp.eu                |   |
+| #diaphoto_bea1636 | BeatclubFC         | mikhailmuzakmen@pod.geraspora.de |   |
+| #diaphoto_bea1637 | (((Deus Figendi))) | deusfigendi@pod.geraspora.de     |   |
+| #diaphoto_bea1638 | Harry Göhde        | nebukadnezar@sechat.org          |   |
+| #diaphoto_bea1639 | YA ∵ ⁹⎷π ⟶ ⧝      | ya@sechat.org                    |   |
+| #diaphoto_bea1640 | Andrea             | andrea_maertl@pod.geraspora.de   |   |
+| #diaphoto_bea1641 | Rasmus Fuhse       | krassmus@pod.geraspora.de        |   |
+| #diaphoto_bea1642 |                    |                                  |   |
+| #diaphoto_bea1643 |                    |                                  |   |
