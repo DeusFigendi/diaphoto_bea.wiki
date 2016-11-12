@@ -8,9 +8,7 @@
 
 The images should be
 - manipulated in the week the game is running.
-- use a licence that allowes dericative works (see → 
-- in der entsprechenden Woche bearbeitet worden sein 
-- unter einer Lizenz stehen, die das bearbeiten erlaubt (siehe dazu -> [Regular used Licenses](https://en.wikipedia.org/wiki/Creative_Commons_license#Seven_regularly_used_licenses))
+- use a licence that allowes dericative works (see → [Regular used Licenses](https://en.wikipedia.org/wiki/Creative_Commons_license#Seven_regularly_used_licenses))
 - "tagged" correct.
 - posted public.
 - every person should **only post one image per week**
