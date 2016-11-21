@@ -29,5 +29,10 @@ Dies ist eine Auflistung aller Leute, die "das Stöckchen" schonmal hatten. Sie 
 | #diaphoto_bea1641 | Rasmus Fuhse       | krassmus@pod.geraspora.de        |   |
 | #diaphoto_bea1642 | (: aNNa :) blume   | lizzischmidt@pod.geraspora.de    |   |
 | #diaphoto_bea1643 | TulluX             | tullux@pod.geraspora.de          |   |
-| #diaphoto_bea1644 |                    |                                  |   |
-| #diaphoto_bea1645 |                    |                                  |   |
+| #diaphoto_bea1644 | BeatclubFC         | mikhailmuzakmen@pod.geraspora.de |   |
+| #diaphoto_bea1645 | (: aNNa :) blume   | lizzischmidt@pod.geraspora.de    |   |
+| #diaphoto_bea1646 | katinka            | yesbutno@pod.geraspora.de        |   |
+| #diaphoto_bea1647 | TulluX             | tullux@pod.geraspora.de          |   |
+| #diaphoto_bea1648 |                    |                                  |   |
+| #diaphoto_bea1649 |                    |                                  |   |
+| #diaphoto_bea1650 |                    |                                  |   |
