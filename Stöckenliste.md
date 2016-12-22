@@ -33,6 +33,10 @@ Dies ist eine Auflistung aller Leute, die "das Stöckchen" schonmal hatten. Sie 
 | #diaphoto_bea1645 | (: aNNa :) blume   | lizzischmidt@pod.geraspora.de    |   |
 | #diaphoto_bea1646 | katinka            | yesbutno@pod.geraspora.de        |   |
 | #diaphoto_bea1647 | TulluX             | tullux@pod.geraspora.de          |   |
-| #diaphoto_bea1648 |                    |                                  |   |
-| #diaphoto_bea1649 |                    |                                  |   |
-| #diaphoto_bea1650 |                    |                                  |   |
+| #diaphoto_bea1648 | (((Deus Figendi))) | deusfigendi@pod.geraspora.de     |   |
+| #diaphoto_bea1649 | BeatclubFC         | mikhailmuzakmen@pod.geraspora.de |   |
+| #diaphoto_bea1650 | Harry Göhde        | nebukadnezar@sechat.org          |   |
+| #diaphoto_bea1651 | Caroline Erre      | carolinerre@framasphere.org      |   |
+| #diaphoto_bea1652 |                    |                                  |   |
+| #diaphoto_bea1653 |                    |                                  |   |
+| #diaphoto_bea1654 |                    |                                  |   |
