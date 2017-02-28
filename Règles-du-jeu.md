@@ -1,4 +1,4 @@
-# Les règles de #Diaphoto_bea :
+# Les « règles » de #Diaphoto_bea :
 
 ### Qui peut participer ?
 Tous ceux qui aiment les jeux sociaux, prendre des photos et faire des choses ensemble.
