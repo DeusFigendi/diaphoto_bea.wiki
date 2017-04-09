@@ -40,3 +40,6 @@ Dies ist eine Auflistung aller Leute, die "das Stöckchen" schonmal hatten. Sie 
 | #diaphoto_bea1652 | --                 |                                  |   |
 | #diaphoto_bea1701 | --                 |                                  |   |
 | #diaphoto_bea1702 | --                 |                                  |   |
+| #diaphoto_bea1703 | Mogway             | trear@framasphere.org            |   |
+| #diaphoto_bea1704 | GrünerApfel        | gruener_apfel@pod.geraspora.de   |   |
+| #diaphoto_bea1705 | TulluX             | tullux@pod.geraspora.de          |   |
