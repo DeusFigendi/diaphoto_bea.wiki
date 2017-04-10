@@ -131,6 +131,6 @@ if(int(last_date) <= current_date):
 	stoeckchenliste_file.write(output_string)
 	stoeckchenliste_file.close()
 	git_process = subprocess.run(['git','add','.'])
-	git_process = subprocess.run(['git','commit','-m','autoupdated Stöchenliste for #diaphoto_bea'+str(last_date)+'"'])
+	git_process = subprocess.run(['git','commit','-m','autoupdated Stöchenliste for #diaphoto_bea'+str(last_date)])
 	git_process = subprocess.run(['git','push'])
 	

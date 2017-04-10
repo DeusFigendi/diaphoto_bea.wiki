@@ -44,3 +44,4 @@ Dies ist eine Auflistung aller Leute, die "das Stöckchen" schonmal hatten. Sie 
 | #diaphoto_bea1704 | --                 |                                  |   |
 | #diaphoto_bea1705 | GrünerApfel        | gruener_apfel@pod.geraspora.de   |   |
 | #diaphoto_bea1706 | TulluX             | tullux@pod.geraspora.de          |   |
+| #diaphoto_bea1707 |Waithamai Dragonqueen| waithamai@pod.geraspora.de       |   |
