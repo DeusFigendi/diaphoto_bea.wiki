@@ -46,3 +46,4 @@ Dies ist eine Auflistung aller Leute, die "das Stöckchen" schonmal hatten. Sie 
 | #diaphoto_bea1706 | TulluX             | tullux@pod.geraspora.de          |   |
 | #diaphoto_bea1707 |Waithamai Dragonqueen| waithamai@pod.geraspora.de       |   |
 | #diaphoto_bea1708 | Kitsune            | kitsune@pod.geraspora.de         |   |
+| #diaphoto_bea1709 | (: aNNa :) blume   | lizzischmidt@pod.geraspora.de    |   |
