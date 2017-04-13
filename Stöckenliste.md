@@ -50,3 +50,4 @@ Dies ist eine Auflistung aller Leute, die "das Stöckchen" schonmal hatten. Sie 
 | #diaphoto_bea1710 | Horschtel          | horschtel@pod.geraspora.de       |   |
 | #diaphoto_bea1711 | BeatclubFC         | mikhailmuzakmen@pod.geraspora.de |   |
 | #diaphoto_bea1712 | Deus Figendi       | deusfigendi@pod.geraspora.de     |   |
+| #diaphoto_bea1713 | Sedonie Di Feeda   | annadi@pod.geraspora.de          |   |
