@@ -52,3 +52,4 @@ Dies ist eine Auflistung aller Leute, die "das Stöckchen" schonmal hatten. Sie 
 | #diaphoto_bea1712 | Deus Figendi       | deusfigendi@pod.geraspora.de     |   |
 | #diaphoto_bea1713 | Sedonie Di Feeda   | annadi@pod.geraspora.de          |   |
 | #diaphoto_bea1714 | Max mal Richtig    | max_erm@despora.de               |   |
+| #diaphoto_bea1715 | Tors10             | designor@pod.geraspora.de        |   |
